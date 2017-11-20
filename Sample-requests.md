@@ -1,5 +1,12 @@
 # Usage
 ## DXL Topics
+### /infoblox/activetrust/tide
+
+### /infoblox/activetrust/tide_lookup
+
+### /infoblox/activetrust/dossier
+
+### /infoblox/activetrust/dossier_lookup
 
 ## Usage examples
 Topic:
