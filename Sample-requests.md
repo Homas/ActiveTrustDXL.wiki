@@ -1,14 +1,13 @@
-# Usage
-## DXL Topics
-### /infoblox/activetrust/tide
+# DXL Topics
+## /infoblox/activetrust/tide
 
-### /infoblox/activetrust/tide_lookup
+## /infoblox/activetrust/tide_lookup
 
-### /infoblox/activetrust/dossier
+## /infoblox/activetrust/dossier
 
-### /infoblox/activetrust/dossier_lookup
+## /infoblox/activetrust/dossier_lookup
 
-## Usage examples
+# Sample requests and responses
 Topic:
 ```
 /infoblox/activetrust/tide
