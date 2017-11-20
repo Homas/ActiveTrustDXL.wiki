@@ -106,7 +106,7 @@ Response:
         "org": "InfoBlox",
         "state": "completed",
         "status": "success",
-        "user": "vpavlov@infoblox.com"
+        "user": "[cut]"
     },
     "job_id": "786cd2ee-8e5c-4d17-b21a-94301b6c8217",
     "results": [
@@ -300,7 +300,7 @@ Response:
             "2c2745d6-c6d3-450c-97ca-82ca5e2e8d4c"
         ],
         "org": "InfoBlox",
-        "user": "vpavlov@infoblox.com"
+        "user": "[cut]"
     },
     "tasks": {
         "2c2745d6-c6d3-450c-97ca-82ca5e2e8d4c": {
