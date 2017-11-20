@@ -7,6 +7,8 @@ The requests send to the topic:
 - a relevant request target is required. See examples below; 
 - other request parameters are optional.
 
+Please refer ActiveTrust Dossier API for the details.
+
 Request a host/domain/fqdn:
 ```
 {
@@ -34,7 +36,35 @@ Request a URL:
 ## /infoblox/activetrust/tide_lookup
 
 ## /infoblox/activetrust/dossier
+The requests send to the topic:
+- must be in a json format;
+- must follow all ActiveTrust Dossier API requirements;
+- `type` fields is required, allowed values: "host", "ip", "url", "email", "hash";
+- `target` is required. 
 
+Please refer ActiveTrust Dossier API for the details.
+
+Request an email:
+```
+{"target":
+  {"one":
+    {"type":"email",
+     "target": "info@example.com",
+     "sources": ["alexa","atp","dns","gcs","geo","gsb","isight","malware_analysis","pdns","ptr","rlabs","rwhois","sdf","whois"]
+    }
+  }
+}
+```
+Request a hash:
+```
+{"target":
+  {"one":
+    {"type":"hash",
+     "target": "5d7583d80e5314ac844eedc6d68c6cd7"
+    }
+  }
+}
+```
 ## /infoblox/activetrust/dossier_lookup
 
 # Sample requests and responses
