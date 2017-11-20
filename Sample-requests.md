@@ -1,6 +1,35 @@
 # DXL Topics
 ## /infoblox/activetrust/tide
-
+The requests send to the topic:
+- must be in a json format;
+- must follow all ActiveTrust TIDE API requirements;
+- `type` fields is required, allowed values: "host", "ip", "url";
+- a relevant request target is required. See examples below; 
+- other request parameters are optional.
+Requesting information about a host/domain/fqdn:
+```
+{
+  "type":"host",
+  "host":"eicar.top",
+  "data_format":"json"
+}
+```
+Requesting information about an IP-address:
+```
+{
+  "type":"ip",
+  "host":"8.8.8.8",
+  "data_format":"xml"
+}
+```
+Requesting information about a URL:
+```
+{
+  "type":"url",
+  "host":"http://example.com",
+  "data_format":"xml"
+}
+```
 ## /infoblox/activetrust/tide_lookup
 
 ## /infoblox/activetrust/dossier
