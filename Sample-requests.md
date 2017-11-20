@@ -6,7 +6,8 @@ The requests send to the topic:
 - `type` fields is required, allowed values: "host", "ip", "url";
 - a relevant request target is required. See examples below; 
 - other request parameters are optional.
-Requesting information about a host/domain/fqdn:
+
+Request a host/domain/fqdn:
 ```
 {
   "type":"host",
@@ -14,7 +15,7 @@ Requesting information about a host/domain/fqdn:
   "data_format":"json"
 }
 ```
-Requesting information about an IP-address:
+Request an IP-address:
 ```
 {
   "type":"ip",
@@ -22,7 +23,7 @@ Requesting information about an IP-address:
   "data_format":"xml"
 }
 ```
-Requesting information about a URL:
+Request a URL:
 ```
 {
   "type":"url",
