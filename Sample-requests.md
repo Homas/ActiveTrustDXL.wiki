@@ -34,6 +34,25 @@ Request a URL:
 }
 ```
 ## /infoblox/activetrust/tide_lookup
+`tide_lookup` provides a simplified access to ActiveTrust TIDE API but with a limited filtering which is usually not required for getting information about a specific IOC.
+The request below shows all available parameters. `data` is only required parameter. If `type` is not set the service tries to detect data type. `max_rec` define how many records maximum should be returned (it is equal `rlimit` in TIDE API).
+
+Request a host:
+```
+{
+  "type":"host",
+  "data":"eicar.top",
+  "format":"json",
+  "max_rec":100
+}
+```
+
+Request an IP:
+```
+{
+  "data":"127.0.0.1"
+}
+```
 
 ## /infoblox/activetrust/dossier
 The requests send to the topic:
