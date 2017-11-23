@@ -10,7 +10,7 @@ The supported topics:
 `/infoblox/activetrust/dossier` and `/infoblox/activetrust/tide` topics provide AS-IS access to the ActiveTrust Dossier and 
 TIDE APIs. Please refer ActiveTrust documentation regarding requests formats.
 
-`/infoblox/activetrust/dossier_lookup` and `/infoblox/activetrust/tide_lookup` topics provide simplified access to the ActiveTrust Dossier and TIDE APIs. Please refer [Sample requests](https://github.com/Homas/ActiveTrustDXL/wiki/Sample-requests) page for the details.
+`/infoblox/activetrust/dossier_lookup` and `/infoblox/activetrust/tide_lookup` topics provide simplified access to the ActiveTrust Dossier and TIDE APIs. Please refer [Requests to the service](https://github.com/Homas/ActiveTrustDXL/wiki/Requests-to-the-service) page for the details.
 
 ## Installation
 To start using the ActiveTrust Dossier/TIDE API DXL Service:
