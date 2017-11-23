@@ -1,17 +1,19 @@
 # Configuration
-`activetrustlookup.config` and `dxlclient.config` must be updated before running the service.
+`activetrustlookup.config` and `dxlclient.config` should be updated before starting the service.
 
-`activetrustlookup.config`
+`activetrustlookup.config` - ActiveTrustDXL service configuration
 ```
 ###############################################################################
 ## ActiveTrust Dossier and TIDE Lookup Service settings
 ###############################################################################
 
 [General]
-#ActiveTrust API Key is required
-apikey=ActiveTrust_API_Key
+#ActiveTrust Dossier and TIDE API Key. Replace [ActiveTrust_API_Key] by a key.
+apikey=[ActiveTrust_API_Key]
 
+#Default output format
 tide_format=json
+#Maximum number of records in a response.
 tide_max_rec=100
 
 ###############################################################################
@@ -39,7 +41,7 @@ tide_max_rec=100
 ;threadCount=10
 ```
 
-`dxlclient.config`
+`dxlclient.config` - DXL service certificates and list of the brokers.
 ```
 [Certs]
 BrokerCertChain=<path-to-cabundle>
