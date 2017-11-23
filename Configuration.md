@@ -1,4 +1,6 @@
 # Configuration
+`activetrustlookup.config` and `dxlclient.config` must be updated before running the service.
+
 `activetrustlookup.config`
 ```
 ###############################################################################
